@@ -3,6 +3,8 @@ local options = {
     lua = { "stylua" },
     -- css = { "prettier" },
     -- html = { "prettier" },
+    -- cpp = {"prettier"},
+    -- javascript = {"prettier"},
   },
 
   -- format_on_save = {

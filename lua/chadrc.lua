@@ -6,7 +6,8 @@
 local M = {}
 
 M.base46 = {
-	theme = "onedark",
+	theme = "vscode_dark",
+  transparency = true,
 
 	-- hl_override = {
 	-- 	Comment = { italic = true },
@@ -20,5 +21,9 @@ M.base46 = {
 --          lazyload = false
 --      }
 --}
+
+M.plugins = "costum.plugins"
+
+
 
 return M
